@@ -18,4 +18,5 @@ While designing it, i wanna have a real feel to it, so for the led i put it in t
 by the topsilk layer (sort of like a button in pokemon to open the ball) and added the led there. 
 -oh and this is my first time learning pcb so yea :p
 # BOM (Bills of Materials)
-
+here is the bom file!
+[BOM PCB NFC](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/3ab00edd5aee7185266450f39e77eac9e272089f/BOM%20Pcb%20NFC%20Pokeball.csv)
