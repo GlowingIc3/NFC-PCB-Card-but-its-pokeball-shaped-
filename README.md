@@ -2,9 +2,12 @@
 a PCB with an NFC in it as a way of exchanging contacts!!\
 # bogos binted(photos)
 3d view
+
 ![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/cecc4e0aeec5b8380df9d21a32c5b8d1a7f2daf6/3d%20view%20pcb%20pokeball.png)
 ![image alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/1ff3fa2390de01c774605c365df148a32cced18f/preview%20pcb.png)
+
 schematic
+
 ![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/89030d4730c2073a55ae164a999c90da67071b74/schmatic%20pcb.png)
 # Description
 -This is a "business card" pcb that i made using easyeda. It can directly
