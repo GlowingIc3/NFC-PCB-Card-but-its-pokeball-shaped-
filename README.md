@@ -1,2 +1,13 @@
-# NFC-PCB-Card-but-its-pokeball-shaped-
-a PCB with an NFC in it as a way of exchanging contacts!!
+# Pokeballshaped NFC Card
+a PCB with an NFC in it as a way of exchanging contacts!!\
+# bogos binted(photos)
+
+# Description
+-This is a "business card" pcb that i made using easyeda. It can directly
+send wireless weblink to your phone through nfc, it will have my contacts, portfolio
+etc. It is shaped like a pokeball because one of my interest is pokemon!!(yayy) and embedded
+into the pcb there are mega salamence(one of my favorite) and quagsire(because hes js silly like that).
+While designing it, i wanna have a real feel to it, so for the led i put it in the middle of the pcb, surrounded 
+by the topsilk layer (sort of like a button in pokemon to open the ball) and added the led there. 
+-oh and this is my first time learning pcb so yea :p
+
