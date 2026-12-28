@@ -3,12 +3,12 @@ a PCB with an NFC in it as a way of exchanging contacts!!\
 # bogos binted(photos)
 3d view
 
-![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/cecc4e0aeec5b8380df9d21a32c5b8d1a7f2daf6/3d%20view%20pcb%20pokeball.png)
-![image alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/1ff3fa2390de01c774605c365df148a32cced18f/preview%20pcb.png)
+![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/0f1529422099073cfb1479e38ee7e12808f0ab0a/image/Screenshot%202026-12-28%20172840.png)
+![image alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/0f1529422099073cfb1479e38ee7e12808f0ab0a/image/Screenshot%202026-12-28%20172814.png)
 
 schematic
 
-![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/89030d4730c2073a55ae164a999c90da67071b74/schmatic%20pcb.png)
+![image_alt](https://github.com/GlowingIc3/NFC-PCB-Card-but-its-pokeball-shaped-/blob/0f1529422099073cfb1479e38ee7e12808f0ab0a/image/Screenshot%202026-12-28%20172822.png)
 # Description
 -This is a "business card" pcb that i made using easyeda. It can directly
 send wireless weblink to your phone through nfc, it will have my contacts, portfolio
